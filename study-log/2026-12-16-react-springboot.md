@@ -57,19 +57,7 @@ public ResponseEntity<?> insertHuman(@Valid @RequestBody HumanDto human) {
 - @ModelAttribute: 요청 파라미터를 객체로 바인딩
 - @RequestBody: 요청 본문을 객체 등으로 변환
 
-```mermaid
-flowchart TD
- A[React input] --> B[useState]
- B --> C[Axios POST JSON]
- C --> D[Tomcat / DispatcherServlet]
- D --> E[RequestBody / Jackson]
- E --> F[DTO 유효성 검사]
- F -->|성공| G[Controller / Service / Mapper]
- G --> H[Oracle DB]
- H --> I[201 응답 / then]
- F -->|실패| J[GlobalExceptionHandler]
- J --> K[오류 응답 / catch]
-```
+React → Axios → Controller → Service → Mapper → DB
 
 ## 새로 배운 자바스크립트 문법
 
@@ -83,15 +71,7 @@ console.log(0 ?? 10); // 0
 
 ?.는 null이나 undefined에 대한 속성 접근을 안전하게 처리하고, ??는 null 또는 undefined일 때만 기본값을 사용한다. Object.values는 객체의 값들을 배열로 반환한다.
 
-서버가 꺼져 있으면 err.response가 없을 수도 있다. 아래는 수업 문법을 적용한 복습용 예시이며 실제 최종 수업 코드와는 구분한다. 상세 오류 데이터가 객체라는 가정이다.
-
-```js
-.catch((err) => {
-  const body = err.response?.data;
-  setMsg(body?.message ?? "요청을 처리하지 못했습니다.");
-  setErrors(Object.values(body?.data ?? {}));
-});
-```
+서버가 꺼져 있으면 `err.response`가 없을 수도 있다. 오류 처리 방법은 추가 복습할 예정이다.
 
 ## 복습할 부분
 
