@@ -7,6 +7,8 @@
 | 날짜 | 내용 |
 | --- | --- |
 | 2026.12.16 | [React와 Spring Boot 연동](study-log/2026-12-16-react-springboot.md) |
+| 2026.12.17 | [부산 맛집 공공 API와 카카오맵](study-log/2026-12-17-public-api-kakao-map.md) |
+| 2026.12.18 | [부산 맛집 리뷰 등록과 조회](study-log/2026-12-18-food-reviews.md) |
 
 ## 복습 중인 내용
 
@@ -14,5 +16,7 @@
 - React의 useState, useEffect
 - Axios 요청과 응답 처리
 - CORS, @RequestBody, 유효성 검사
+- 공공 API 호출, 맛집 상세 조회, 지도 출력
+- 리뷰 등록 및 조회, 요청·응답 객체 분리, Builder와 Stream
 
 아직 혼자 코드를 작성할 때 막히는 부분이 많아서 수업 내용과 헷갈렸던 부분을 같이 기록하려고 한다.
