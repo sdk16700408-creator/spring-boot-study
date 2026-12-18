@@ -97,7 +97,7 @@ WHERE UC_SEQ = 70
 ORDER BY REVIEW_NO DESC;
 ```
 
-Mapper의 @Select에서는 고정된 70 대신 `#{ucSeq}`를 사용하고 List<Review>를 반환한다. DB에서 조회한 Review를 그대로 화면에 제공하지 않고 ReviewResponse로 변환했다. 날짜도 문자열로 바꿔 전달한다.
+Mapper의 @Select에서는 고정된 70 대신 `#{ucSeq}`를 사용하고 `List<Review>`를 반환한다. DB에서 조회한 Review를 그대로 화면에 제공하지 않고 ReviewResponse로 변환했다. 날짜도 문자열로 바꿔 전달한다.
 
 ```java
 // ReviewResponse
