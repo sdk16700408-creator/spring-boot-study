@@ -77,7 +77,7 @@ protected boolean shouldNotFilter(HttpServletRequest request)
 - SecurityConfig는 회원가입과 로그인 POST에 permitAll을 적용하고, 그 외 보호 API에 authenticated를 적용한다.
 - URI와 HTTP 메소드를 함께 고려해야 한다. 로그인 예외도 POST로 제한하고 Bearer 형식 검사를 강화하는 것은 후속 개선안이다.
 
-추가로 AuthMapper의 단건 조회 반환 타입을 Optional<Member>로 바꾸고, UserDetailsServiceImpl에서 조회 결과가 없으면 orElseThrow로 UsernameNotFoundException을 발생시키도록 작성했다. 활성 회원만 조회하는 STATUS = 'N' 조건도 사용한다.
+추가로 AuthMapper의 단건 조회 반환 타입을 `Optional<Member>`로 바꾸고, UserDetailsServiceImpl에서 조회 결과가 없으면 orElseThrow로 UsernameNotFoundException을 발생시키도록 작성했다. 활성 회원만 조회하는 STATUS = 'N' 조건도 사용한다.
 
 ```java
 Member user = authMapper.loadUser(username)
