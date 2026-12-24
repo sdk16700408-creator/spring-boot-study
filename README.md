@@ -12,6 +12,7 @@
 | 2026.12.21 | [회원가입과 Spring Security 로그인 인증](study-log/2026-12-21-member-auth-security.md) |
 | 2026.12.22 | [JWT 로그인, 인증 필터, 인가](study-log/2026-12-22-jwt-auth-filter.md) |
 | 2026.12.23 | [회원 관리 API 확장, JWT 필터 개선 및 SOLID](study-log/2026-12-23-member-management-solid.md) |
+| 2026.12.24 | [게시판 작성, 파일 업로드, 페이징 및 상세 조회](study-log/2026-12-24-board-upload-pagination.md) |
 
 ## 복습 중인 내용
 
@@ -27,5 +28,8 @@
 - JWT 발급·검증, JwtFilter, SecurityContext, 인증과 인가, /me 조회
 - 공개 API의 JWT 필터 제외 조건, Optional, 비밀번호 변경·회원탈퇴, DTO 검증
 - SOLID, 인터페이스 의존과 동적 바인딩, 요청 데이터의 흐름 추적
+- MultipartFile, Java NIO, UUID 파일명, 선택적 파일 첨부와 파일 저장 인터페이스
+- MyBatis XML Mapper, Oracle 시퀀스 및 NULL 바인딩, OFFSET 페이징
+- 목록·상세 조회 데이터 분리, 정적 팩토리 메소드 of/from, Optional 예외 처리
 
 아직 혼자 코드를 작성할 때 막히는 부분이 많아서 수업 내용과 헷갈렸던 부분을 같이 기록하려고 한다.
