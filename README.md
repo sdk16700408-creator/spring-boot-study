@@ -13,6 +13,7 @@
 | 2026.12.22 | [JWT 로그인, 인증 필터, 인가](study-log/2026-12-22-jwt-auth-filter.md) |
 | 2026.12.23 | [회원 관리 API 확장, JWT 필터 개선 및 SOLID](study-log/2026-12-23-member-management-solid.md) |
 | 2026.12.24 | [게시판 작성, 파일 업로드, 페이징 및 상세 조회](study-log/2026-12-24-board-upload-pagination.md) |
+| 2026.12.28 | [게시글 수정·삭제, 댓글 작성·조회와 공개 API](study-log/2026-12-28-board-update-delete-comments.md) |
 
 ## 복습 중인 내용
 
@@ -31,5 +32,7 @@
 - MultipartFile, Java NIO, UUID 파일명, 선택적 파일 첨부와 파일 저장 인터페이스
 - MyBatis XML Mapper, Oracle 시퀀스 및 NULL 바인딩, OFFSET 페이징
 - 목록·상세 조회 데이터 분리, 정적 팩토리 메소드 of/from, Optional 예외 처리
+- PATCH/DELETE, 작성자 권한 검증, 논리 삭제, MyBatis 동적 SQL 및 @Param 바인딩
+- 댓글의 1:N 관계, Oracle DEFAULT, DTO 목록 변환(Stream map), GET 공개 인가와 API 분리 설계
 
 아직 혼자 코드를 작성할 때 막히는 부분이 많아서 수업 내용과 헷갈렸던 부분을 같이 기록하려고 한다.
