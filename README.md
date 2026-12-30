@@ -15,6 +15,7 @@
 | 2026.12.24 | [게시판 작성, 파일 업로드, 페이징 및 상세 조회](study-log/2026-12-24-board-upload-pagination.md) |
 | 2026.12.28 | [게시글 수정·삭제, 댓글 작성·조회와 공개 API](study-log/2026-12-28-board-update-delete-comments.md) |
 | 2026.12.29 | [React 회원가입·JWT 로그인과 인증 상태 관리](study-log/2026-12-29-react-jwt-auth-context.md) |
+| 2026.12.30 | [React 회원 관리, 게시판 페이징·상세 조회·댓글·삭제](study-log/2026-12-30-react-member-board-comments.md) |
 
 ## 복습 중인 내용
 
@@ -37,5 +38,7 @@
 - 댓글의 1:N 관계, Oracle DEFAULT, DTO 목록 변환(Stream map), GET 공개 인가와 API 분리 설계
 
 - Context API와 커스텀 훅, Axios 요청 인터셉터, 새로고침 시 인증 복원, PrivateRoute
+- 비밀번호 변경·회원 탈퇴, React Router 동적 경로, 페이징과 배열 누적, Promise 비동기 응답
+- Props로 댓글 영역 연결, map의 JSX 반환, POST 성공 후 Effect 재조회, 작성자 조건부 렌더링과 삭제 처리
 
 아직 혼자 코드를 작성할 때 막히는 부분이 많아서 수업 내용과 헷갈렸던 부분을 같이 기록하려고 한다.
