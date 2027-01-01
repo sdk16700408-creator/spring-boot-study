@@ -17,11 +17,11 @@
 | 2026.12.29 | [React 회원가입·JWT 로그인과 인증 상태 관리](study-log/2026-12-29-react-jwt-auth-context.md) |
 | 2026.12.30 | [React 회원 관리, 게시판 페이징·상세 조회·댓글·삭제](study-log/2026-12-30-react-member-board-comments.md) |
 | 2026.12.31 | [React 게시글 작성·수정, Spring AI와 Ollama 연동](study-log/2026-12-31-react-board-form-ollama.md) |
-| 2027.01.01~02 | [즐거운 와인파티 개인 프로젝트 구현 및 검증](study-log/2027-01-01-wineparty-project.md) |
 
 ## 개인 프로젝트
 
 - [즐거운 와인파티 — 모임 참여 의사 CRUD](projects/wineparty/README.md)
+- [2027.01.01~02 개인 프로젝트 개발 기록](projects/wineparty/dev-log/2027-01-01-02.md)
 - [프로젝트 구조 학습 지도 4장](projects/wineparty/docs/README.md)
 
 ## 복습 중인 내용

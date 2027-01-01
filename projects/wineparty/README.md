@@ -178,9 +178,11 @@ SOLID: Controller(HTTP 요청), Service(업무 규칙), Mapper(SQL), DTO(입출�
 - 기존 Maven/Gradle ZIP은 별도 보존하고 이 버전만 새로 제작했다.
 
 
-## 2027.01.01~02 진행 현황 및 학습 자료
+## 개발 기록 및 학습 자료
 
-- [개인 프로젝트 학습 기록](../../study-log/2027-01-01-wineparty-project.md)
+제작 환경에서 백엔드 빌드가 중단됐던 이후, 1월 1~2일 실제 Windows PC의 STS에서 서버 실행, Swagger, Oracle 연동 및 React의 정상 CRUD 흐름을 직접 확인했다. 학원 PC 실행 및 예외 요청 테스트는 남아 있다.
+
+- [개인 프로젝트 학습 기록](dev-log/2027-01-01-02.md)
 - [SQL · React · Spring Boot · 전체 요청 흐름 구조도](docs/README.md)
 
 공개 저장소에는 실제 로컬 설정을 포함하지 않았다. 학원과 같은 IDE 실행 방식을 유지하려면 프로젝트 전용 DB 접속 정보와 JWT 비밀키를 자신의 로컬 STS 실행 환경에 입력한다. 직접 작성한 개인 설정값은 Git에 커밋하지 않는다.
