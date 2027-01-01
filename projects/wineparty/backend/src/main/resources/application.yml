@@ -1,0 +1,18 @@
+server:
+  port: 8000
+spring:
+  application:
+    name: wineparty
+  datasource:
+    url: ${DB_URL:jdbc:oracle:thin:@localhost:1521/XEPDB1}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: oracle.jdbc.OracleDriver
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+    jdbc-type-for-null: VARCHAR
+  mapper-locations: classpath:mapper/*.xml
+jwt:
+  secret: ${JWT_SECRET}
+  access-minutes: 15

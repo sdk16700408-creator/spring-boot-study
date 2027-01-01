@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.kh.wineparty.post.model.dao.PostMapper">
+    <select id="findAll" resultType="com.kh.wineparty.post.model.vo.Post">
+        SELECT POST_NO, POST_TITLE, POST_CONTENT, CREATED_AT, MEETING_DATE, MEETING_LOCATION
+        FROM TB_POST
+        ORDER BY CREATED_AT DESC, POST_NO DESC
+    </select>
+    <select id="findByPostNo" resultType="com.kh.wineparty.post.model.vo.Post">
+        SELECT POST_NO, POST_TITLE, POST_CONTENT, CREATED_AT, MEETING_DATE, MEETING_LOCATION
+        FROM TB_POST
+        WHERE POST_NO = #{postNo}
+    </select>
+</mapper>
